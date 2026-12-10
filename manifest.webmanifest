@@ -1,0 +1,19 @@
+{
+  "name": "CONTROL BAR",
+  "short_name": "CONTROL BAR",
+  "description": "Gestión de bar: inventario, tareas, incidencias y eventos",
+  "start_url": "/gestion-bar/",
+  "scope": "/gestion-bar/",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
